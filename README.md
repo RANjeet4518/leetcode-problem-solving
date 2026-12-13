@@ -421,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0785-is-graph-bipartite](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0841-keys-and-rooms) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/1382-balance-a-binary-search-tree) |
@@ -493,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0785-is-graph-bipartite](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/1971-find-if-path-exists-in-graph) |
 ## Heap (Priority Queue)
@@ -803,6 +805,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
@@ -818,8 +821,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0207-course-schedule) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/RANjeet4518/leetcode-problem-solving/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
